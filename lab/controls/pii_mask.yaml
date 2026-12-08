@@ -1,0 +1,20 @@
+spec_version: v1
+kind: control
+control:
+  artifact_name: PII Filter
+  name: pii_mask
+  display_name: pii_mask
+  description: Masks email, phone and Singapore NRIC/FIN on the way in and out.
+  hooks:
+  - agent_pre_invoke
+  - agent_post_invoke
+  priority: 60
+  config:
+    detect_email: true
+    detect_phone: true
+    default_mask_strategy: redact
+    redaction_text: '[REDACTED]'
+    custom_patterns:
+    - (?i)\b[STFGM]\d{7}[A-Z]\b
+  agent_names:
+  - clinical_assistant

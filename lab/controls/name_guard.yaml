@@ -1,0 +1,20 @@
+spec_version: v1
+kind: control
+control:
+  artifact_name: GuardrailsCustomModel
+  name: name_guard
+  display_name: name_guard
+  description: Blocks messages that contain a patient's personal name. The policy is written in plain English, no code.
+  hooks:
+  - agent_pre_invoke
+  priority: 40
+  config:
+    model: groq/openai/gpt-oss-120b
+    prompt_template: |
+      You are a privacy filter for a clinical assistant. Decide whether the text below contains the personal name of a patient or other member of the public (for example "Daniel Wong", "Mrs Lee" or "Mdm Siti binte Rahman"). These are NOT patient names and must be allowed: clinician or staff names that follow a title such as Dr, Prof, Nurse or Pharmacist (for example "Dr Lim"), ID numbers, phone numbers and email addresses (other filters handle those), and generic words such as "patient", "doctor" or "clinic". Answer with exactly one word: BLOCK if the text contains a patient or public personal name, otherwise ALLOW.
+
+      Text: [[content]]
+    keywords_to_block: BLOCK
+    block_message: Please remove patient names and ask again.
+  agent_names:
+  - clinical_assistant

@@ -1,0 +1,12 @@
+spec_version: v1
+kind: knowledge_base
+name: clinical_research_kb
+description: |
+  Synthetic training documents: the post-remission relapse monitoring protocol (EC-RM-01),
+  the biomarker trend interpretation guide (EC-BM-02) and a fictional summary of a study on
+  medication adherence and relapse. Use for questions about follow-up schedules by risk band,
+  how to record a biomarker trend, and what the adherence evidence says.
+documents:
+  - relapse_monitoring_protocol.txt
+  - biomarker_interpretation_guide.txt
+  - adherence_and_relapse_summary.txt

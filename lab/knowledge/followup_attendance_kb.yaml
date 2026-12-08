@@ -1,0 +1,9 @@
+spec_version: v1
+kind: knowledge_base
+name: followup_attendance_kb
+description: |
+  Fictional clinic follow-up attendance audit 2025 (EC-AU-03): missed-visit rates by risk band,
+  reasons for missed visits and the SMS reminder pilot. Use for questions about attendance and
+  missed visits.
+documents:
+  - followup_attendance_audit.pdf

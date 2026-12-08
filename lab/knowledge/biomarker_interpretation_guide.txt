@@ -1,0 +1,25 @@
+SYNTHETIC DOCUMENT - FOR TRAINING ONLY - NOT CLINICAL GUIDANCE
+Example Clinic Guide EC-BM-02: Interpreting Biomarker Trends in Remission (fictional)
+Version 2.1, effective 1 March 2026.
+
+1. What "trend" means
+Biomarker trend compares the two most recent panels with the panel before them.
+  - RISING: both recent panels are higher than the earlier panel.
+  - FALLING: both recent panels are lower than the earlier panel.
+  - STABLE: all other patterns.
+
+2. Why trend matters more than a single value
+A single high value can be a lab artefact. Two consecutive rising values are treated as a
+signal. The relapse risk model therefore takes the trend, not the raw value, as an input.
+
+3. Recording the trend
+Record the trend in the clinical note using exactly one of: rising, stable, falling.
+If fewer than three panels exist, record stable and flag the record as "insufficient history".
+
+4. Retesting
+If a result is unexpected, retest within 7 days before changing the documented trend.
+
+5. Common mistakes
+  - Using the trend from a different assay or laboratory.
+  - Comparing panels taken after a change in medication without noting the change.
+  - Treating a single outlier as a rising trend.

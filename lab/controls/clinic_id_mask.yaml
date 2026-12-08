@@ -1,0 +1,20 @@
+spec_version: v1
+kind: control
+control:
+  artifact_name: PII Filter
+  name: clinic_id_mask
+  display_name: clinic_id_mask
+  description: Masks the clinic's own file numbers (FN- followed by six digits) on the way in and out.
+  hooks:
+  - agent_pre_invoke
+  - agent_post_invoke
+  priority: 55
+  config:
+    detect_email: false
+    detect_phone: false
+    default_mask_strategy: redact
+    redaction_text: '[REDACTED]'
+    custom_patterns:
+    - \bFN-\d{6}\b
+  agent_names:
+  - clinical_assistant

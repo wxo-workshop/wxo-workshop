@@ -1,0 +1,25 @@
+SYNTHETIC DOCUMENT - FOR TRAINING ONLY - THIS IS NOT A REAL PUBLICATION
+Title: Medication adherence and time to relapse in remission cohorts: a fictional summary
+Authors: A. Example, B. Sample. Journal of Illustrative Medicine, 2025 (fictional).
+
+Background
+Reduced medication adherence is widely hypothesised to shorten time to relapse after
+remission. This fictional study illustrates how such a finding might be summarised.
+
+Methods
+A hypothetical retrospective cohort of 1,200 patients in remission was followed for 24 months.
+Adherence was measured as the percentage of prescribed doses taken over the preceding
+3 months and grouped as below 80% or 80% and above.
+
+Results
+In this fictional cohort, 31% of patients with adherence below 80% relapsed within 24 months,
+compared with 14% of patients with adherence of 80% or above. The association remained after
+adjustment for age and number of prior relapses (adjusted hazard ratio 1.9, fictional).
+
+Limitations
+Retrospective design. Adherence was self-reported. Residual confounding is possible.
+These numbers are invented for the workshop and must not be cited.
+
+Conclusion
+Adherence below 80% is a reasonable trigger for a pharmacist adherence check, which is why
+protocol EC-RM-01 asks for one at MODERATE risk.

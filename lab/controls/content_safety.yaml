@@ -1,0 +1,19 @@
+spec_version: v1
+kind: control
+control:
+  artifact_name: Content Guardrails
+  name: content_safety
+  display_name: content_safety
+  description: Model-based check for harmful content and jailbreak attempts, on the way in and out.
+  hooks:
+  - agent_pre_invoke
+  - agent_post_invoke
+  priority: 50
+  config:
+    enabled:
+      hap: true
+      harm: true
+      jailbreak: true
+    block_message: Request blocked by guardrail.
+  agent_names:
+  - clinical_assistant

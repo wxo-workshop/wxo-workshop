@@ -1,0 +1,32 @@
+SYNTHETIC DOCUMENT - FOR TRAINING ONLY - NOT CLINICAL GUIDANCE
+Example Clinic Protocol EC-RM-01: Post-Remission Relapse Monitoring (fictional)
+Version 3.0, effective 1 January 2026. Owner: Example Clinic Quality Committee.
+
+1. Purpose
+This protocol sets the follow-up schedule for patients in documented remission. It is
+used together with the relapse risk model, which assigns a LOW, MODERATE or HIGH risk band.
+
+2. Follow-up schedule by risk band
+LOW risk (estimated relapse probability below 0.25):
+  - Routine review every 12 weeks.
+  - Repeat biomarker panel at each review.
+MODERATE risk (probability 0.25 to 0.60):
+  - Review every 6 weeks.
+  - Repeat biomarker panel at each review.
+  - Pharmacist adherence check at the next visit.
+HIGH risk (probability above 0.60):
+  - Clinician review within 1 week.
+  - Repeat biomarker panel within 1 week.
+  - Case discussed at the next multidisciplinary meeting.
+
+3. Escalation
+Any patient with a rising biomarker trend on two consecutive panels is escalated to the
+treating consultant regardless of risk band.
+
+4. Limits of the model
+The relapse risk model is decision support. It does not replace clinical judgement. A
+LOW band does not exclude relapse. Clinicians may override the band with documented reasons.
+
+5. Data handling
+Patient identifiers (NRIC, name, contact details) must not be entered into general-purpose
+AI tools. Use age, months since remission and clinical indicators only.
